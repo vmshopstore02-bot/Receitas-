@@ -1,0 +1,6 @@
+{
+  "name": "Chef Visionário - Receitas Inteligentes",
+  "description": "Gere receitas detalhadas e personalizadas a partir de fotos de pratos ou vídeos de culinária usando Inteligência Artificial.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
